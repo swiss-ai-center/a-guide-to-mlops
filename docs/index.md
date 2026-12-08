@@ -33,6 +33,9 @@ home:
         team. This guide is a practical path from notebook experiments to production,
         built for engineers and small teams. We selected tools that minimize friction for
         established workflows, with a focus on SMEs.
+        Meet us in person at the
+        <a href="https://ai-days.swiss-ai-center.ch/" class="crew-link" target="_blank" rel="noopener">AI Days, the applied AI conference for Swiss SMEs</a>
+        organized by HES-SO and the Swiss AI Center.
       actions:
         - type: primary
           text: Presentation
@@ -42,6 +45,10 @@ home:
           text: PDF
           icon: lucide/file-text
           url: "https://mlops.swiss-ai-center.ch/presentation/a-guide-to-mlops-presentation.pdf"
+        - type: secondary
+          text: AI Days
+          icon: lucide/calendar
+          url: "https://ai-days.swiss-ai-center.ch/"
     - id: intro
       label: Mission briefing
       prefix: Introduction
